@@ -58,7 +58,7 @@
     }
 </script>
 
-<div class="h-screen flex items-center justify-center overflow-hidden bg-[url('images/bg.png')] bg-no-repeat bg-cover bg-center text-white">
+<div class="h-screen flex items-center justify-center overflow-hidden bg-[url('images/bg.png')] bg-no-repeat bg-cover bg-center text-white font-mono">
 
     <div class="bg-neutral-900/90 border border-white/10 shadow-xl flex items-center justify-center flex-col w-fit rounded-2xl p-4">
         <form class="m-5"
